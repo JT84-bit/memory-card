@@ -1,0 +1,21 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  justify-content:space-between;
+  align-items: center;
+  border: #33cc33 inset 5px;
+  width: 100vw;
+  max-width: 1500px;
+  height: 100vh;
+  max-height: 800px;
+  background-image: url('./assets/duck-hunt-video-game-far-shot.jpg');
+  background-size: cover;
+}
+
+
+

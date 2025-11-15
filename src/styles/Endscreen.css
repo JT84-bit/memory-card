@@ -1,0 +1,35 @@
+@font-face {
+    font-family: pixel;
+    src: url('../fonts/pixelFont2.ttf');
+}
+
+.endGame {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20vw;
+    max-width: 400px;
+    height: 30vh;
+    max-height: 700px;
+    color: white;
+    font-family: pixel;
+}
+
+.gzBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+    width: 100%;
+    border: 5px solid #33cc33;
+    background-color: black;
+}
+
+.dog {
+    width: 40%;
+    height: 35%;
+    background-image: url('../assets/dog.png');
+    background-size: contain;
+}

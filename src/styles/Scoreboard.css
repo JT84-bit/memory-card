@@ -1,0 +1,50 @@
+.scoreBoard {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    justify-content: space-around;
+    width: 26vw;
+    max-width: 600px;
+    height: 10vh;
+    max-height: 100px;
+    border: #33cc33 solid 5px;
+    border-radius: 10px;
+    background-color: black;
+    color: #33cc33;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.hitsText {
+    margin-left: 3%;
+}
+
+.recordText {
+    margin-left: 3%;
+}
+
+.hits, .record {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.hitsContainer, .recordContainer {
+    display: flex;
+    justify-content: space-around;
+    align-content: center;
+    width: 80%;
+    height: 100%;
+}
+
+.duck {
+    background-image: url('../assets/duckWhite.svg');
+    height: 30px;
+    width: 30px;
+}
+
+.correct {
+    background-image: url('../assets/duckRed.svg');
+    height: 30px;
+    width: 30px;
+}

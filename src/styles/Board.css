@@ -1,0 +1,10 @@
+.board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 korttia vierekkäin */
+    grid-template-rows: repeat(2, auto);   /* 2 riviä */
+    gap: 1rem; /* väli korttien välillä */
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center; 
+  }

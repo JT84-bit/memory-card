@@ -1,0 +1,33 @@
+@font-face {
+    font-family: banger;
+    src: url('../fonts/duck_hunt_by_wurdbendur_d6lz4k.ttf');
+}
+
+.headerContainer {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+    width: 20vw;
+    max-width: 400px;
+    height: 20vh;
+    max-height: 200px;
+    color: white;
+    font-family: banger;
+    font-size: 40px;
+}
+
+.split {
+    align-self: center;
+    width: 80%;
+    height: 10px;
+    background-color: white;
+}
+
+.headerFirst {
+    margin-right: 20%;
+}
+
+.headerSecond {
+    margin-left: 53%;
+}
